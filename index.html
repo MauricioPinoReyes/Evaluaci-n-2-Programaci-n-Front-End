@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">  
+    <title>TaskFlow | Gestor de Tareas</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">
+  </head>
+  <body>
+    <div class="wrapper">
+      <!-- Formulario de Tarea -->
+      <form class="task-form" id="taskForm">
+        <div class="task-input">
+          <input type="text" id="titulo" placeholder="Título de la tarea" required>
+        </div>
+        
+        <div class="form-row">
+          <div class="form-group">
+            <label for="prioridad">Prioridad:</label>
+            <select id="prioridad" required>
+              <option value="">Seleccionar</option>
+              <option value="Alta">🔴 Alta</option>
+              <option value="Media">🟡 Media</option>
+              <option value="Baja">🟢 Baja</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="fechaLimite">Fecha límite:</label>
+            <input type="date" id="fechaLimite" required>
+          </div>
+        </div>
+        
+        <button type="submit" class="add-btn">Agregar Tarea</button>
+      </form>
+
+      <div class="controls">
+        <div class="filters">
+          <span class="active" id="all">Todas</span>
+          <span id="pending">Pendientes</span>
+          <span id="completed">Completas</span>
+        </div>
+        <button class="clear-btn">Limpiar Todo</button>
+      </div>
+      
+      <ul class="task-box"></ul>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
